@@ -11,6 +11,7 @@ export interface Project {
   githubUrl: string;
   stats?: string;
   accent: string;
+  hasLivePreview: boolean;
 }
 
 export const projects: Project[] = [
@@ -32,7 +33,8 @@ export const projects: Project[] = [
     liveUrl: "https://crave-dash-lemon.vercel.app/",
     githubUrl: "https://github.com/Srithan-1005/CraveDash",
     stats: "Production Live • Multi-Role Architecture",
-    accent: "#A1C5C1"
+    accent: "#A1C5C1",
+    hasLivePreview: true
   },
   {
     id: "medquery-ai",
@@ -49,13 +51,57 @@ export const projects: Project[] = [
       "Strict data privacy safeguards and clear non-prescriptive medical disclaimers"
     ],
     technologies: ["React.js", "Python", "FastAPI", "LangChain", "RAG", "Vector DB", "Tailwind CSS"],
+    liveUrl: "https://med-query-one.vercel.app/",
     githubUrl: "https://github.com/Srithan-1005",
-    stats: "Multilingual • RAG Document Pipeline",
-    accent: "#93C5FD"
+    stats: "Production Live • RAG Document Pipeline",
+    accent: "#93C5FD",
+    hasLivePreview: true
+  },
+  {
+    id: "bharathverse",
+    number: "03",
+    title: "BharathVerse",
+    tagline: "Immersive Cultural Discovery & Heritage Exploration Platform",
+    category: "Full-Stack & Cultural Tech",
+    description:
+      "An immersive digital platform celebrating India's rich cultural tapestry — exploring diverse traditions, heritage sites, folk arts, classical music, cuisine, and regional stories through an engaging, interactive interface.",
+    highlights: [
+      "Rich multi-regional content curating India's diverse cultural and historical heritage",
+      "Interactive discovery interface with filterable regional culture categories",
+      "Responsive design optimized for immersive storytelling and visual content",
+      "Modular content architecture enabling scalable addition of regional features"
+    ],
+    technologies: ["React.js", "JavaScript", "Tailwind CSS", "REST APIs", "Responsive Design"],
+    liveUrl: "https://bharathverse.vercel.app/",
+    githubUrl: "https://github.com/Srithan-1005/BharathVerse",
+    stats: "Live Platform • Cultural Content Engine",
+    accent: "#FB923C",
+    hasLivePreview: true
+  },
+  {
+    id: "voice-ai",
+    number: "04",
+    title: "Voice AI",
+    tagline: "Intelligent Voice-Activated AI Conversational Interface",
+    category: "AI & Speech Interfaces",
+    description:
+      "A cutting-edge voice AI application enabling real-time voice-to-text interaction with large language models. Leverages speech recognition and AI response streaming to create a natural, hands-free conversational experience.",
+    highlights: [
+      "Real-time speech recognition with low-latency audio capture and processing",
+      "LLM-powered intelligent conversational responses to spoken queries",
+      "Streaming AI responses for natural turn-taking dialogue experience",
+      "Clean minimalist UI focused on voice-first interaction ergonomics"
+    ],
+    technologies: ["React.js", "JavaScript", "Web Speech API", "OpenAI API", "Node.js", "Tailwind CSS"],
+    liveUrl: "https://voice-ai-mu.vercel.app/",
+    githubUrl: "https://github.com/Srithan-1005/voice-ai",
+    stats: "Voice-First • Real-Time LLM",
+    accent: "#A78BFA",
+    hasLivePreview: true
   },
   {
     id: "campus-pilot",
-    number: "03",
+    number: "05",
     title: "Campus Pilot",
     tagline: "AI-Driven Smart Campus Management & Academic Analytics System",
     category: "EdTech & Enterprise SaaS",
@@ -70,11 +116,12 @@ export const projects: Project[] = [
     technologies: ["React.js", "Node.js", "Express.js", "PostgreSQL", "REST APIs", "Tailwind CSS"],
     githubUrl: "https://github.com/Srithan-1005",
     stats: "Enterprise RBAC • Predictive Analytics",
-    accent: "#C4B5FD"
+    accent: "#C4B5FD",
+    hasLivePreview: false
   },
   {
     id: "pixella-ai",
-    number: "04",
+    number: "06",
     title: "Pixella AI",
     tagline: "AI Resume Analyzer & Intelligent Job Matching Engine",
     category: "Career Tech & NLP",
@@ -89,11 +136,12 @@ export const projects: Project[] = [
     technologies: ["React.js", "JavaScript", "Python", "NLP", "REST APIs", "Tailwind CSS"],
     githubUrl: "https://github.com/Srithan-1005",
     stats: "ATS Benchmarking • Semantic Matching",
-    accent: "#FDE047"
+    accent: "#FDE047",
+    hasLivePreview: false
   },
   {
     id: "food-munch",
-    number: "05",
+    number: "07",
     title: "Food Munch",
     tagline: "High-Performance Interactive Culinary Showcase",
     category: "Frontend Engineering",
@@ -108,6 +156,7 @@ export const projects: Project[] = [
     liveUrl: "https://restaurant-management-sable.vercel.app/",
     githubUrl: "https://github.com/Srithan-1005",
     stats: "Live Showcase • 100% Responsive",
-    accent: "#FCA5A5"
+    accent: "#FCA5A5",
+    hasLivePreview: true
   }
 ];
