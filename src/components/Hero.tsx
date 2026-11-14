@@ -65,20 +65,41 @@ export const Hero = () => {
             </span>
           </h1>
 
-          {/* Professional Narrative & Core Philosophy */}
-          <div className="mt-8 sm:mt-10 max-w-3xl grid grid-cols-1 md:grid-cols-12 gap-6 items-baseline">
-            <p className="md:col-span-8 text-lg sm:text-xl lg:text-2xl font-light text-zinc-700 leading-relaxed">
-              Building intelligent digital experiences through code and AI.
-              Specialized in crafting <span className="font-medium text-zinc-950">scalable React.js architectures</span>, high-performance backend APIs, and applied <span className="font-medium text-zinc-950">LLM & RAG platforms</span>.
-            </p>
+          {/* Professional Narrative, Photo Card & Core Philosophy */}
+          <div className="mt-8 sm:mt-10 max-w-5xl grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+            <div className="md:col-span-8 space-y-6">
+              <p className="text-lg sm:text-xl lg:text-2xl font-light text-zinc-700 leading-relaxed">
+                Building intelligent digital experiences through code and AI.
+                Specialized in crafting <span className="font-medium text-zinc-950">scalable React.js architectures</span>, high-performance backend APIs, and applied <span className="font-medium text-zinc-950">LLM & RAG platforms</span>.
+              </p>
 
-            <div className="md:col-span-4 flex flex-col gap-2 pt-2 border-t md:border-t-0 md:border-l md:pl-6 border-black/10">
-              <span className="font-mono text-xs text-zinc-400 uppercase tracking-widest">
-                Current Focus
-              </span>
-              <span className="text-xs text-zinc-700 font-mono leading-relaxed">
-                B.Tech CSE '27 • CVR College of Engg • 450+ Algorithmic Challenges Solved
-              </span>
+              <div className="flex flex-col gap-2 pt-2 border-t border-black/10">
+                <span className="font-mono text-xs text-zinc-400 uppercase tracking-widest">
+                  Current Focus
+                </span>
+                <span className="text-xs text-zinc-700 font-mono leading-relaxed">
+                  B.Tech CSE '27 • CVR College of Engg • 450+ Algorithmic Challenges Solved
+                </span>
+              </div>
+            </div>
+
+            {/* Profile Photo Display Card */}
+            <div className="md:col-span-4 flex justify-center md:justify-end">
+              <div className="relative group">
+                <div className="absolute -inset-1 rounded-3xl bg-gradient-to-tr from-[#A1C5C1] to-emerald-400 opacity-30 blur-lg group-hover:opacity-60 transition duration-500" />
+                <div className="relative w-44 sm:w-52 h-56 sm:h-64 rounded-2xl overflow-hidden border-2 border-white/80 shadow-xl bg-zinc-900">
+                  <img
+                    src="/srithan.jpg"
+                    alt="K. Srithan"
+                    className="w-full h-full object-cover object-top filter grayscale contrast-110 group-hover:grayscale-0 transition-all duration-500 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent pointer-events-none" />
+                  <div className="absolute bottom-3 left-3 right-3 text-white text-[11px] font-mono leading-tight">
+                    <span className="font-bold block">K. SRITHAN</span>
+                    <span className="text-zinc-300 text-[10px]">Hyderabad, IN</span>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
 
