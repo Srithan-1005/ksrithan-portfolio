@@ -19,42 +19,52 @@ export function App() {
       {/* Slide-over Navbar & Brand Trigger */}
       <Navbar />
 
-      {/* Interactive Scroll Expansion Hero using K. Srithan's Photo & Name */}
-      <ScrollExpandMedia
-        mediaType="image"
-        mediaSrc="/srithan.jpg"
-        bgImageSrc="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1920&q=80"
-        title="SRITHAN KONTHAM"
-        date="Full-Stack Engineer & AI Architect"
-        scrollToExpand="Scroll down to expand portfolio"
-        textBlend
-      >
-        <div className="w-full -mt-10 sm:-mt-16">
-          {/* Hero Section */}
-          <Hero />
+      <main>
+        {/* Main Hero Section with Srithan's Photo Card & Narrative */}
+        <Hero />
 
-          {/* 01 // Verified Achievements & DSA Milestone */}
-          <Highlights />
+        {/* Interactive Scroll Expansion Reel with Srithan's Photo & Title */}
+        <section className="relative w-full overflow-hidden border-y border-black/[0.08] bg-zinc-950 text-white">
+          <div className="pt-10 px-6 flex flex-col items-center justify-center text-center">
+            <span className="font-mono text-xs uppercase tracking-widest text-[#A1C5C1] bg-white/5 border border-white/10 px-3.5 py-1.5 rounded-full mb-2">
+              INTERACTIVE PROFILE SHOWCASE
+            </span>
+            <p className="text-xs font-mono text-zinc-400">
+              Scroll or swipe over the canvas to interactively expand the visual profile
+            </p>
+          </div>
+          <ScrollExpandMedia
+            mediaType="image"
+            mediaSrc="/srithan.jpg"
+            bgImageSrc="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1920&q=80"
+            title="SRITHAN KONTHAM"
+            date="Full-Stack Engineer & AI Architect"
+            scrollToExpand="Scroll to Expand Canvas"
+            textBlend
+          />
+        </section>
 
-          {/* 02 // Selected Works & Interactive Project Showcase (Dark Canvas) */}
-          <Projects />
+        {/* 01 // Verified Achievements & DSA Milestone */}
+        <Highlights />
 
-          {/* 03 // Technical Skills & Categorized Competencies (Celadon Container) */}
-          <Skills />
+        {/* 02 // Selected Works & Interactive Project Showcase (Dark Canvas) */}
+        <Projects />
 
-          {/* 04 // Education & Engineering Milestones */}
-          <Journey />
+        {/* 03 // Technical Skills & Categorized Competencies (Celadon Container) */}
+        <Skills />
 
-          {/* 05 // AI Philosophy & Architecture */}
-          <AIPhilosophy />
+        {/* 04 // Education & Engineering Milestones */}
+        <Journey />
 
-          {/* 06 // Contact & Direct Communication */}
-          <Contact />
-        </div>
+        {/* 05 // AI Philosophy & Architecture */}
+        <AIPhilosophy />
 
-        {/* Footer */}
-        <Footer />
-      </ScrollExpandMedia>
+        {/* 06 // Contact & Direct Communication */}
+        <Contact />
+      </main>
+
+      {/* Footer */}
+      <Footer />
     </div>
   );
 }
