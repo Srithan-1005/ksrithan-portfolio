@@ -158,5 +158,27 @@ export const projects: Project[] = [
     stats: "Live Showcase • 100% Responsive",
     accent: "#FCA5A5",
     hasLivePreview: true
+  },
+  {
+    id: "paisa-ai",
+    number: "08",
+    title: "Paisa AI",
+    tagline: "AI-Powered Personal Finance & Expense Intelligence Platform",
+    category: "FinTech & Generative AI",
+    description:
+      "PaisaPulse is an intelligent personal finance copilot built for software engineers, salaried professionals, and freelancers. It unifies multi-bank accounts, tracks daily burn rates, detects subscriptions, and provides a mathematically grounded AI financial advisor — with zero hallucinations and complete data privacy.",
+    highlights: [
+      "Daily Money Intelligence: converts monthly income into daily benchmarks with 'Safe-to-Spend Today' calculations",
+      "Paisa AI Copilot answers affordability questions using deterministic arithmetic and verified data — no hallucinations",
+      "Double-counting elimination reconciles internal transfers, credit card payments, and refunds accurately",
+      "RBI Account Aggregator gateway simulation with HDFC, ICICI, SBI, Axis bank CSV parsing and deduplication",
+      "Financial Scenario Simulator: What-If sliders for salary hikes, subscriptions, job-loss runway planning",
+      "DPDP & privacy-first: client-side data sovereignty with 1-click permanent data erasure"
+    ],
+    technologies: ["Next.js 14", "TypeScript", "React 18", "Tailwind CSS", "Recharts", "Lucide React", "date-fns"],
+    githubUrl: "https://github.com/Srithan-1005/Paisa-AI",
+    stats: "FinTech AI • Privacy-First Architecture",
+    accent: "#4ADE80",
+    hasLivePreview: false
   }
 ];
